@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SELENE - Atmosfera</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/favicon/site.webmanifest" />
+
+    <link rel="stylesheet" href="/atmosfera/atmosfera.css">
+    <link rel="stylesheet" href="/responsive.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="topbar-left">
+            <h1 class="logo">ATMOSFERA & CONTROLE AMBIENTAL</h1>
+        </div>
+
+        <div class="topbar-right">
+            <span class="station">SOL-142</span>
+            <span class="dot"></span>
+            <span id="currentTime">00:00:00</span>
+        </div>
+    </header>
+
+    <div class="main-layout">
+        <div class="vertical-nav" id="verticalNav">
+            <div class="nav-vertical-item" data-page="index">
+                <i class="fa-solid fa-house"></i>
+            </div>
+            <div class="nav-vertical-item" data-page="energia">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+            <div class="nav-vertical-item" data-page="agua">
+                <i class="fa-solid fa-droplet"></i>
+            </div>
+            <div class="nav-vertical-item active" data-page="atmosfera">
+                <i class="fa-solid fa-cloud"></i>
+            </div>
+            <div class="nav-vertical-item" data-page="alimentos">
+                <i class="fa-solid fa-burger"></i>
+            </div>
+            <div class="nav-vertical-item alert-item" data-page="alertas">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <div class="nav-vertical-item" data-page="satelite">
+                <i class="fa-solid fa-satellite-dish"></i>
+            </div>
+        </div>
+
+        <div class="right-content">
+            <div class="squares-container">
+                <!-- Primeira linha: 3 quadrados -->
+                <div class="square-row">
+                    <!-- Quadrado 1: Oxigênio O₂ -->
+                    <div class="square">
+                        <div class="square-title">OXIGÊNIO O₂</div>
+                        <div class="square-content">
+                            <div class="main-data">
+                                <span class="main-value">21.2</span>
+                                <span class="main-unit">%</span>
+                            </div>
+                            <div class="info-row">
+                                <span>CONCENTRAÇÃO ATUAL</span>
+                                <span>21.2%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span>IDEAL</span>
+                                <span>21.0%</span>
+                            </div>
+                            <div class="info-row">
+                                <span>STATUS</span>
+                                <span>NORMAL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quadrado 2: Dióxido de Carbono CO₂ -->
+                    <div class="square">
+                        <div class="square-title">DIÓXIDO DE CARBONO CO₂</div>
+                        <div class="square-content">
+                            <div class="main-data">
+                                <span class="main-value">412</span>
+                                <span class="main-unit">PPM</span>
+                            </div>
+                            <div class="info-row">
+                                <span>CONCENTRAÇÃO ATUAL</span>
+                                <span>412 PPM</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 41%;"></div>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span>LIMITE SEGURO</span>
+                                <span>800 PPM</span>
+                            </div>
+                            <div class="info-row">
+                                <span>STATUS</span>
+                                <span>NORMAL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quadrado 3: Pressão -->
+                    <div class="square">
+                        <div class="square-title">PRESSÃO</div>
+                        <div class="square-content">
+                            <div class="main-data">
+                                <span class="main-value">101.3</span>
+                                <span class="main-unit">KPA</span>
+                            </div>
+                            <div class="info-row">
+                                <span>PRESSÃO ATMOSFÉRICA</span>
+                                <span>101.3 KPA</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span>IDEAL</span>
+                                <span>101.3 KPA</span>
+                            </div>
+                            <div class="info-row">
+                                <span>STATUS</span>
+                                <span>ESTÁVEL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Segunda linha: 3 quadrados -->
+                <div class="square-row">
+                    <!-- Quadrado 4: Umidade Relativa -->
+                    <div class="square">
+                        <div class="square-title">UMIDADE RELATIVA</div>
+                        <div class="square-content">
+                            <div class="main-data">
+                                <span class="main-value">55</span>
+                                <span class="main-unit">%</span>
+                            </div>
+                            <div class="info-row">
+                                <span>UMIDADE ATUAL</span>
+                                <span>55%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 55%;"></div>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span>IDEAL</span>
+                                <span>45-65%</span>
+                            </div>
+                            <div class="info-row">
+                                <span>STATUS</span>
+                                <span>NORMAL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quadrado 5: Composição Atmosférica -->
+                    <div class="square">
+                        <div class="square-title">COMPOSIÇÃO ATMOSFÉRICA</div>
+                        <div class="square-content" style="width: 100%;">
+                            <table class="quality-table">
+                                <thead>
+                                    <tr>
+                                        <th class="col-parametro">ELEMENTO</th>
+                                        <th class="col-valor">CONCENTRAÇÃO</th>
+                                        <th class="col-status">STATUS</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Nitrogênio N₂</span>
+                                        <td class="col-valor">78.1%</td>
+                                        <td class="col-status">
+                                            <span class="status-badge">NORMAL</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Oxigênio O₂</span>
+                                        <td class="col-valor">21.2%</td>
+                                        <td class="col-status">
+                                            <span class="status-badge">NORMAL</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Argônio Ar</span>
+                                        <td class="col-valor">0.9%</td>
+                                        <td class="col-status">
+                                            <span class="status-badge">NORMAL</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>CO₂ + Outros</span>
+                                        <td class="col-valor">0.08%</td>
+                                        <td class="col-status">
+                                            <span class="status-badge">NORMAL</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                             </table>
+                        </div>
+                    </div>
+
+                    <!-- Quadrado 6: Filtros e Sistemas Ativo -->
+                    <div class="square">
+                        <div class="square-title">FILTROS E SISTEMAS ATIVO</div>
+                        <div class="square-content">
+                            <div class="main-data">
+                                <span class="main-value">94</span>
+                                <span class="main-unit">%</span>
+                            </div>
+                            <div class="info-row">
+                                <span>EFICIÊNCIA GERAL</span>
+                                <span>94%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 94%;"></div>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span>FILTROS HEPA</span>
+                                <span>ATIVO</span>
+                            </div>
+                            <div class="info-row">
+                                <span>SCRUBBERS CO₂</span>
+                                <span>ATIVO</span>
+                            </div>
+                            <div class="info-row">
+                                <span>GERADOR O₂</span>
+                                <span>ATIVO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Horário atual
+        function updateTime() {
+            const now = new Date();
+            document.getElementById('currentTime').textContent = now.toLocaleTimeString('pt-BR', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit'
+            });
+        }
+        updateTime();
+        setInterval(updateTime, 1000);
+
+        // Mapeamento das páginas
+        const pages = {
+            index: '../index.html',
+            energia: '../energia/energia.html',
+            agua: '../agua/agua.html',
+            atmosfera: '../atmosfera/atmosfera.html',
+            alimentos: '../alimentos/alimentos.html',
+            alertas: '../alertas/alertas.html',
+            satelite: '../satelites/satelites.html'
+        };
+
+        // Adiciona evento de clique nos itens de navegação
+        document.querySelectorAll('.nav-vertical-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const page = this.dataset.page;
+                if (page && pages[page]) {
+                    window.location.href = pages[page];
+                }
+            });
+        });
+    </script>
+</body>
+</html>
